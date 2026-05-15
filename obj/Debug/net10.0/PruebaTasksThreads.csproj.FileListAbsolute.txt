@@ -1,0 +1,14 @@
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\bin\Debug\net10.0\PruebaTasksThreads.exe
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\bin\Debug\net10.0\PruebaTasksThreads.deps.json
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\bin\Debug\net10.0\PruebaTasksThreads.runtimeconfig.json
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\bin\Debug\net10.0\PruebaTasksThreads.dll
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\bin\Debug\net10.0\PruebaTasksThreads.pdb
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\obj\Debug\net10.0\PruebaTasksThreads.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\obj\Debug\net10.0\PruebaTasksThreads.AssemblyInfoInputs.cache
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\obj\Debug\net10.0\PruebaTasksThreads.AssemblyInfo.cs
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\obj\Debug\net10.0\PruebaTasksThreads.csproj.CoreCompileInputs.cache
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\obj\Debug\net10.0\PruebaTasksThreads.dll
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\obj\Debug\net10.0\refint\PruebaTasksThreads.dll
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\obj\Debug\net10.0\PruebaTasksThreads.pdb
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\obj\Debug\net10.0\PruebaTasksThreads.genruntimeconfig.cache
+C:\Users\lesly\Desktop\PruebaTasksThreads\PruebaTasksThreads\obj\Debug\net10.0\ref\PruebaTasksThreads.dll
